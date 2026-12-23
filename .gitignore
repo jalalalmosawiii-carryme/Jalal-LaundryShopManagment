@@ -1,0 +1,10 @@
+# Visual Studio & .NET GitIgnore
+.vs/
+bin/
+obj/
+*.user
+*.suo
+.dotnet/
+.nuget/
+artifacts/
+src/LaundryShopManager.Installer/Payload/
